@@ -14,7 +14,7 @@ const heading = document.querySelector('#heading');
 const root = document.documentElement;
 
 function applyThemeColor() {
-    heading.style.color = getComputedStyle(root).getPropertyValue('--brand-blue').trim();
+    heading.style.color = getComputedStyle(root).getPropertyValue('--brand-green').trim();
 }
 
 showState('loading');

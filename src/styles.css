@@ -144,6 +144,7 @@ body {
 #app {
     display: flex;
     flex-direction: column;
+    container-type: inline-size;
 }
 
 .widget-body {
@@ -168,14 +169,10 @@ body {
 
 h1 {
     margin: 0;
-    color: var(--brand-blue);
+    color: var(--brand-green);
     font-size: clamp(1.5rem, 7cqw, 2.25rem);
     font-weight: 650;
     line-height: 1.1;
-}
-
-#app {
-    container-type: inline-size;
 }
 
 .skeleton {
